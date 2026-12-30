@@ -1,0 +1,8 @@
+{
+  "id": "pleo-visor-blue",
+  "displayName": "Pleo · Visera azul",
+  "description": "Pleo de Pleometric en su versión «Visera azul». Adaptación para Codex bajo CC BY-NC 4.0.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 2,
+  "kind": "animal"
+}

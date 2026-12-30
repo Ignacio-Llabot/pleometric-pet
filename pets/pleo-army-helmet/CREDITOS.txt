@@ -1,0 +1,15 @@
+Pleo para Codex
+
+«Pleo» © 2026 Pleometric
+https://github.com/Pleometric/pleo-model
+Versión de origen 60c94eb75a7ca04db0991492fc1c030967b5a2dc
+
+Licencia Creative Commons Atribución-NoComercial 4.0 Internacional
+https://creativecommons.org/licenses/by-nc/4.0/
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Adaptación para uso no comercial. Se usó pleo.blend con el estilo 08 («Casco militar»).
+Se adaptaron la cámara, los tiempos y las poses del modelo para nueve
+acciones de Codex y dieciséis direcciones de mirada. Se renderizaron
+fotogramas transparentes y se agruparon en una hoja WebP sin pérdida.
+Conservá el crédito, la licencia y el detalle de cambios al compartirla.

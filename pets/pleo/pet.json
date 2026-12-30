@@ -1,0 +1,8 @@
+{
+  "id": "pleo",
+  "displayName": "Pleo",
+  "description": "El pingüino de Pleometric con ojos de corazón y tupé negro. Adaptación para Codex bajo CC BY-NC 4.0.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 2,
+  "kind": "animal"
+}

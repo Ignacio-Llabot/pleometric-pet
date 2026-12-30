@@ -1,0 +1,8 @@
+{
+  "id": "pleo-durag",
+  "displayName": "Pleo · Durag",
+  "description": "Pleo de Pleometric en su versión «Durag». Adaptación para Codex bajo CC BY-NC 4.0.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 2,
+  "kind": "animal"
+}
